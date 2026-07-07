@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Anshu Pathak
 
-<!--
-**anshupathak20/anshupathak20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Aspiring Data Analyst passionate about turning data into meaningful insights.
 
-Here are some ideas to get you started:
+🎓 Learning Data Analytics
+📍 Delhi, India
+💼 Open to Internship Opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- SQL
+- Python
+- Power BI
+- Excel
+- Pandas
+- NumPy
+- Data Visualization
+- Statistics
+- AI
+
+## 📂 Featured Projects
+
+### 📊 SuperStore Sales Dashboard
+- Built an interactive Power BI dashboard.
+- Analyzed sales, profit, and regional performance.
+
+### 🎵 Music Store Analysis
+- Used SQL to answer business questions.
+- Performed data analysis using complex SQL queries.
+
+## 📚 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Machine Learning
+- Statistics
+
+## 📫 Connect with Me
+
+- LinkedIn: https://linkedin.com/in/your-link
+- Email: youremail@gmail.com
+
+⭐ Thanks for visiting my profile!
